@@ -1,3 +1,14 @@
+<img width="1367" height="514" alt="Mass Balance Dashboard - 5" src="https://github.com/user-attachments/assets/f68d32e6-4bdb-4013-b752-0b02f35d3580" />
+<img width="1366" height="562" alt="Mass Balance Dashboard - 4" src="https://github.com/user-attachments/assets/05a69fc1-bef5-4607-940a-777fed185acd" />
+<img width="1335" height="540" alt="Mass Balance Dashboard - 3" src="https://github.com/user-attachments/assets/e1a9f418-8cbf-4b0d-b481-2e84a36d9d45" />
+<img width="1307" height="582" alt="Mass Balance Dashboard - 2" src="https://github.com/user-attachments/assets/07f3ddae-09c7-45d4-8519-96c5f2914e96" />
+<img width="1324" height="514" alt="Mass Balance Dashboard - 1" src="https://github.com/user-attachments/assets/36fb92d5-aa17-4c70-ae10-e93ec88b92fe" />
+<img width="1157" height="587" alt="Auxillary breakup dashboard 4" src="https://github.com/user-attachments/assets/69b9db4d-872c-4926-85a2-dddde30367ce" />
+<img width="1158" height="561" alt="Auxillary breakup dashboard 3" src="https://github.com/user-attachments/assets/a74d8828-0249-403a-88d5-3b555c7db6da" />
+<img width="1164" height="656" alt="Auxillary breakup dashboard 2" src="https://github.com/user-attachments/assets/1ef3e6a7-0c82-4e80-b355-5d343e21cd8c" />
+<img width="1152" height="672" alt="Auxillary breakup dashboard 1" src="https://github.com/user-attachments/assets/fc7d2f0f-4866-4f2a-b676-3a1d8e498ee0" />
+<img width="1324" height="450" alt="Mass Balance Dashboard - 7" src="https://github.com/user-attachments/assets/5539f926-fa2f-4e01-a5a9-9de73d04bbd4" />
+<img width="1228" height="626" alt="Mass Balance Dashboard - 6" src="https://github.com/user-attachments/assets/21918e31-7d48-4704-93ed-b055ab795485" />
 # cogen-plant-excel-automation
 Auxillary Power Breakup &amp; Mass Balance
 # Cogeneration Power Plant — Automated Operational & Mass Balance Reporting
